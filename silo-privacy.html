@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Silo by ZeroCloud Works</title>
+  <meta name="description" content="Official Privacy Policy for Silo — Private SMS Studio by ZeroCloud Works. Free, ad-free, 100% local-first default SMS messaging designed for global privacy compliance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #121212;
+      --surface: #1A1918;
+      --surface-elevated: #22201E;
+      --text-primary: #EAE2D3;
+      --text-secondary: #9C9488;
+      --accent: #C46848;
+      --border: #2B2825;
+      --sage: #6B9E78;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-primary);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 15.5px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 72px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(196, 104, 72, 0.35);
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    a:hover {
+      color: var(--text-primary);
+      border-bottom-color: var(--text-primary);
+    }
+
+    code {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.88em;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: var(--text-primary);
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(18, 18, 18, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text-primary);
+      border-bottom: none;
+    }
+
+    .brand-logo {
+      width: 44px;
+      height: 32px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      display: block;
+      margin-top: 1px;
+    }
+
+    .offline-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .offline-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--sage);
+      display: inline-block;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 48px 24px 0;
+    }
+
+    .hero {
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+
+    .eyebrow {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(36px, 5vw, 48px);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+    }
+
+    .subtitle {
+      color: var(--text-secondary);
+      font-size: 16px;
+      max-width: 660px;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      margin-top: 22px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .meta-strip strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 40px;
+    }
+
+    .summary-title {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+    }
+
+    .summary-item {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .summary-item h3 {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .summary-item p {
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    section {
+      margin-bottom: 34px;
+    }
+
+    h2 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 27px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .section-num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    p {
+      color: #D2C9BA;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+      margin: 12px 0 16px;
+      padding: 0;
+    }
+
+    ul li {
+      position: relative;
+      padding-left: 20px;
+      margin-bottom: 10px;
+      color: #D2C9BA;
+    }
+
+    ul li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 11px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    li strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-top: 14px;
+    }
+
+    .contact-box p {
+      margin-bottom: 6px;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer {
+      max-width: 820px;
+      margin: 48px auto 0;
+      padding: 24px 24px 0;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    @media (max-width: 560px) {
+      .header-inner {
+        padding: 14px 16px;
+      }
+      main {
+        padding: 32px 16px 0;
+      }
+      .offline-pill {
+        font-size: 10.5px;
+        padding: 5px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-lockup">
+        <svg class="brand-logo" viewBox="0 0 108 82" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ZeroCloud Works logo">
+          <circle cx="88" cy="21" r="6.5" fill="#C46848" />
+          <circle cx="32" cy="54" r="20" fill="#EAE2D3" />
+          <circle cx="76" cy="54" r="20" fill="#EAE2D3" />
+          <circle cx="54" cy="36" r="24" fill="#EAE2D3" />
+          <rect x="32" y="40" width="44" height="34" fill="#EAE2D3" />
+          <polyline points="38,41 27,52 38,63" fill="none" stroke="#121212" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+          <rect x="46" y="39" width="16" height="26" rx="8" fill="none" stroke="#121212" stroke-width="4.5" />
+          <line x1="45" y1="62" x2="63" y2="42" stroke="#C46848" stroke-width="4.2" stroke-linecap="round" />
+          <polyline points="70,41 81,52 70,63" fill="none" stroke="#121212" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <div>
+          <span class="brand-name">ZeroCloud Works</span>
+          <span class="brand-sub">Local-First Software Studio</span>
+        </div>
+      </a>
+      <div class="offline-pill">
+        <span class="offline-dot"></span>
+        <span>Free &amp; Ad-Free</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="eyebrow">Privacy Policy</div>
+      <h1>Silo — Private SMS Studio</h1>
+      <p class="subtitle">
+        This Privacy Policy explains how <strong>ZeroCloud Works</strong> ("we," "us," or "our") handles information in connection with the Android application <strong>Silo — Private SMS Studio</strong> (package ID <code>com.zerocloudworks.silo</code>) and related customer support communications.
+      </p>
+      <div class="meta-strip">
+        <span>Effective: <strong>December 29, 2026</strong></span>
+        <span>Controller / Fiduciary: <strong>ZeroCloud Works</strong></span>
+        <span>Contact: <strong><a href="mailto:zerocloudworks@gmail.com">zerocloudworks@gmail.com</a></strong></span>
+      </div>
+    </div>
+
+    <div class="summary-card">
+      <div class="summary-title">Privacy Architecture Summary</div>
+      <div class="summary-grid">
+        <div class="summary-item">
+          <h3>Zero Message Harvesting</h3>
+          <p>Silo reads and organizes your SMS/MMS strictly on your device. We never upload, analyze remotely, or share your texts or OTPs.</p>
+        </div>
+        <div class="summary-item">
+          <h3>Strict Default-Handler Scope</h3>
+          <p>SMS permissions are used exclusively while Silo is your active Default SMS app and cease immediately if you switch handlers.</p>
+        </div>
+        <div class="summary-item">
+          <h3>100% Free &amp; Ad-Free</h3>
+          <p>Silo currently has no ads, no paid subscriptions, no user accounts, and no third-party tracking SDKs.</p>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <h2><span class="section-num">01</span> Scope &amp; In-App Data We Do Not Collect</h2>
+      <p>
+        Silo is engineered on a strict privacy-by-design, local-first model. ZeroCloud Works operates no messaging backend servers and does <strong>not</strong> collect, transmit, store remotely, sell, rent, or share any in-app personal data, including:
+      </p>
+      <ul>
+        <li>Your SMS or MMS message contents, one-time passcodes (OTPs), financial or transactional alerts, attachments, or message timestamps.</li>
+        <li>Your phone number, contacts list, sender phone numbers, or communication graph.</li>
+        <li>Device advertising identifiers (AAID), cross-app tracking signals, behavioral analytics, or automated crash telemetry sent to external servers.</li>
+      </ul>
+      <p>
+        Silo never uses one user's messages, contacts, or local filters to build shared databases or influence another user's experience.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="section-num">02</span> Default SMS Handler Permissions &amp; Local Processing</h2>
+      <p>
+        To function as your device's primary SMS/MMS messaging client, Silo requests only the permissions strictly necessary for core local messaging functionality, in compliance with Google Play's SMS and Contacts permissions policies:
+      </p>
+      <ul>
+        <li><strong>SMS &amp; MMS Permissions (<code>READ_SMS</code>, <code>RECEIVE_SMS</code>, <code>SEND_SMS</code>, <code>RECEIVE_MMS</code>, <code>RECEIVE_WAP_PUSH</code>, <code>WRITE_SMS</code>):</strong> Used solely while you have actively designated Silo as your device's <strong>Default SMS Handler</strong> to display conversations, send and receive messages, manage notifications, organize messages locally, and delete or archive threads on your device. If you change your Default SMS Handler to another application in Android Settings, Silo immediately stops accessing these SMS capabilities.</li>
+        <li><strong>Contacts Access (<code>READ_CONTACTS</code>, if granted):</strong> Used exclusively on-device to resolve phone numbers into saved contact names and display photos inside your local message threads, and to let you pick recipients when composing a message. Contact information is read strictly locally via Android's Contacts Provider and is never copied to any external server or shared with third parties.</li>
+        <li><strong>Notifications &amp; Phone State (where applicable):</strong> Used solely to display incoming message alerts and support dual-SIM selection when sending SMS messages.</li>
+        <li><strong>Biometric / Device Lock (where enabled):</strong> Any optional app or private folder lock relies strictly on Android's native <code>BiometricPrompt</code> API locally; ZeroCloud Works never accesses or stores biometric data or device PINs.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="section-num">03</span> Mobile Carrier Network Notice</h2>
+      <p>
+        Silo is a local SMS/MMS client that sends and receives messages exclusively through Android's native telephony framework over your mobile carrier's cellular network. Standard SMS and MMS messages are transmitted by your cellular carrier (not by ZeroCloud Works) and are subject to your mobile carrier's own privacy practices, network security, and standard messaging rates.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="section-num">04</span> Pricing &amp; Zero Advertising</h2>
+      <p>
+        Silo is currently provided <strong>free of charge and completely ad-free</strong>, with no advertising SDKs, no sponsored inbox messages, and no in-app purchases. If ZeroCloud Works introduces optional paid features in a future release, this Privacy Policy will be updated prior to release and any payments would be handled exclusively by Google Play Billing.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="section-num">05</span> Local Storage, Control &amp; Deletion</h2>
+      <p>
+        Your SMS and MMS history is stored locally inside Android's system Telephony database on your device, and Silo's local preferences reside strictly in your device's sandboxed application storage.
+      </p>
+      <ul>
+        <li>Deleting a message or conversation inside Silo removes it from your device's local SMS storage.</li>
+        <li>Switching your Default SMS app in Android Settings and clearing Silo's app storage or uninstalling Silo permanently removes all local app preferences and settings from your device without affecting any cloud account (as none exists).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="section-num">06</span> Voluntary Customer Support Communications &amp; Retention</h2>
+      <p>
+        ZeroCloud Works only receives personal information if you voluntarily choose to contact us by email at <a href="mailto:zerocloudworks@gmail.com">zerocloudworks@gmail.com</a> (such as your email address, display name, and any details you include in your message). Please do <strong>not</strong> include sensitive SMS screenshots, bank OTPs, or personal contact details in support emails.
+      </p>
+      <ul>
+        <li><strong>Purposes &amp; Legal Bases:</strong> We process voluntary support correspondence solely to respond to your inquiry, provide technical assistance, maintain accurate service and communication records, prevent fraud or abuse, comply with applicable legal obligations, and establish, exercise, or defend legal claims (pursuant to contractual necessity, legitimate interests, and legal compliance under applicable privacy laws).</li>
+        <li><strong>Data Retention:</strong> We retain support correspondence in our email records for as long as reasonably necessary to fulfill the purposes outlined above—including maintaining support continuity, complying with statutory, tax, or regulatory record-keeping obligations, resolving disputes, and protecting our legal rights—in accordance with applicable law.</li>
+        <li><strong>Email Infrastructure &amp; International Transfers:</strong> Support emails are hosted using Google's mail infrastructure (Google LLC) and reviewed by ZeroCloud Works in India. By emailing us directly, you acknowledge that your correspondence is processed across jurisdictions with standard industry security safeguards maintained by our email provider.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="section-num">07</span> Third-Party Services &amp; External Links</h2>
+      <p>
+        Silo integrates no third-party advertising networks, social media SDKs, cloud messaging servers, spam-reporting servers, or analytics platforms. Selecting external links in Settings (such as this Privacy Policy, Terms of Service, or our studio homepage) opens your device's default browser and is governed by the respective website's policies.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="section-num">08</span> Global Privacy Rights &amp; Regional Compliance</h2>
+      <p>
+        Because Silo collects no personal data within the application and maintains no user accounts, ZeroCloud Works generally holds no personal data about you unless you have voluntarily corresponded with us by email. Where applicable law grants privacy rights concerning voluntary support communications, we honor them in accordance with statutory frameworks worldwide:
+      </p>
+      <ul>
+        <li><strong>European Economic Area (EEA), Switzerland &amp; United Kingdom (GDPR / UK GDPR):</strong> Depending on the circumstances, you may have the right to request access to, rectification of, restriction of, or objection to the processing of personal data contained in voluntary support emails, or to request erasure where no overriding statutory basis applies. You also retain the right to lodge a complaint with your local data protection supervisory authority.</li>
+        <li><strong>California &amp; U.S. State Privacy Laws (CCPA / CPRA and Equivalent State Acts):</strong> ZeroCloud Works does <strong>not</strong> "sell" or "share" personal information for cross-context behavioral advertising, does not use or disclose sensitive personal information to infer characteristics, and will never discriminate against you for exercising any statutory privacy right.</li>
+        <li><strong>India (Digital Personal Data Protection Act, 2023 — DPDP Act):</strong> ZeroCloud Works acts as the Data Fiduciary solely with respect to voluntary support communications you initiate. You may request access to, correction of, or grievance redressal regarding such information by contacting our designated Grievance Contact below.</li>
+        <li><strong>Statutory Exceptions &amp; Verification:</strong> All privacy requests—including requests for erasure—are evaluated in good faith subject to identity verification and applicable legal exemptions. Consistent with GDPR Article 17(3), CCPA § 1798.105(d), and equivalent provisions under global privacy statutes, we may retain necessary correspondence records where retention is required to comply with a legal obligation, detect or prevent security incidents or fraud, maintain essential business records, or establish, exercise, or defend legal claims.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="section-num">09</span> Children's Privacy &amp; Security</h2>
+      <p>
+        Silo is a general-audience messaging utility and does not knowingly collect personal information from children under the age of 13 (or the higher minimum age of digital consent in your jurisdiction, including 16 under GDPR where applicable or 18 under India's DPDP Act). By processing all SMS/MMS messages strictly locally on your device without cloud synchronization, Silo eliminates remote server-breach risks by architecture.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="section-num">10</span> Policy Updates &amp; Grievance / Privacy Contact</h2>
+      <p>
+        We may update this Privacy Policy periodically to reflect new offline features or evolving platform and legal requirements. Material updates will be published on this page with a revised effective date.
+      </p>
+      <div class="contact-box">
+        <p><strong>Data Controller / Fiduciary &amp; Grievance Contact:</strong> ZeroCloud Works</p>
+        <p><strong>Application:</strong> Silo — Private SMS Studio (<code>com.zerocloudworks.silo</code>)</p>
+        <p><strong>Email:</strong> <a href="mailto:zerocloudworks@gmail.com">zerocloudworks@gmail.com</a></p>
+        <p><strong>Jurisdiction:</strong> India</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 ZeroCloud Works. All rights reserved.</span>
+    <span>Crafted for Privacy. Built to Stay Offline.</span>
+  </footer>
+</body>
+</html>
