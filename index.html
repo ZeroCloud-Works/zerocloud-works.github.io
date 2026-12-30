@@ -223,13 +223,36 @@
       border-color: rgba(107, 158, 120, 0.35);
     }
 
+    .app-title-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
     .app-card h2 {
       font-family: "Cormorant Garamond", Georgia, serif;
       font-size: 32px;
       font-weight: 600;
       color: var(--text-primary);
       line-height: 1.1;
-      margin-bottom: 4px;
+      margin-bottom: 0;
+    }
+
+    .coming-soon-tag {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(196, 104, 72, 0.12);
+      border: 1px solid rgba(196, 104, 72, 0.38);
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      line-height: 1.2;
     }
 
     .app-subtitle {
@@ -389,7 +412,10 @@
             <span class="app-tag">Documents</span>
             <span class="app-tag">Free + Pro</span>
           </div>
-          <h2>PageCore</h2>
+          <div class="app-title-row">
+            <h2>PageCore</h2>
+            <span class="coming-soon-tag">Coming Soon</span>
+          </div>
           <span class="app-subtitle">Private PDF Studio</span>
           <p>
             Fast offline PDF reader and local document toolkit. Read in Original, Warm Paper, Obsidian, or Editorial Light themes, plus local signing, merging, compression, password protection, and a biometric Private Vault.
@@ -407,7 +433,10 @@
             <span class="app-tag">Audio</span>
             <span class="app-tag">Free + Pro</span>
           </div>
-          <h2>VoxCore</h2>
+          <div class="app-title-row">
+            <h2>VoxCore</h2>
+            <span class="coming-soon-tag">Coming Soon</span>
+          </div>
           <span class="app-subtitle">Private Acoustic Studio</span>
           <p>
             Studio-grade offline voice recorder and on-device DSP mastering suite. Capture clean audio with live markers, apply one-tap mastering presets, trim dead air, convert formats locally, and lock private recordings with biometrics.
@@ -425,7 +454,9 @@
             <span class="app-tag">Messaging</span>
             <span class="app-tag free-tag">Free &amp; Ad-Free</span>
           </div>
-          <h2>Silo</h2>
+          <div class="app-title-row">
+            <h2>Silo</h2>
+          </div>
           <span class="app-subtitle">Private SMS Studio</span>
           <p>
             Calm, distraction-free default SMS/MMS messaging designed strictly for on-device privacy. Zero cloud syncing, zero ad networks, and zero message harvesting—keeping your inbox entirely on your phone.
